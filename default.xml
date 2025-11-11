@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote name="github"
+          fetch="https://github.com/"
+          revision="main" />
+          
+  <!-- <remote name="private-gerrit"
+          fetch="ssh://gerrit.mycompany.com:29418/"
+          review="gerrit.mycompany.com"
+          revision="refs/heads/develop" /> -->
+
+
+  <default remote="github"
+           revision="main"
+           sync-j="4"
+           sync-c="true" />
+  <project name="javnson/gmp_pro.git" path="external/gmp_pro" />
+
+
+  <!-- <project name="my-company/core-firmware"
+           path="firmware/core"
+           remote="private-gerrit"
+           revision="a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4" />
+
+           
+  <project name="my-company/debug-tools"
+           path="tools/debug"
+           remote="private-gerrit"
+           revision="refs/tags/v1.2.3"
+           groups="notdefault, tools" />
+
+
+  <project name="external-libs/lib-with-submodules"
+           path="libs/libfoo"
+           sync-s="true" />
+
+
+  <project name="big-data/huge-binary-repo"
+           path="data/binaries"
+           clone-depth="1"
+           groups="notdefault, binaries" /> -->
+
+           
+  </manifest>
